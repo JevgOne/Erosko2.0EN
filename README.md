@@ -451,3 +451,4 @@ This English version includes:
 - ✅ Consistent terminology across the entire app
 
 **Result**: A fully functional English version of Erosko2.0 with professional, consistent translations throughout the platform! 🚀
+# Force redeploy st 19. listopadu 2025 19:58:21 CET
