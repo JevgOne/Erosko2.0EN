@@ -1,11 +1,11 @@
-import NextAuth from 'next-auth';
-import authConfig from './auth.config.edge';
+import { NextResponse } from 'next/server';
+import type { NextRequest } from 'next/server';
 
-// Edge-compatible auth instance for middleware
-// Uses the same JWT/session callbacks as auth.ts but without database imports
-const { auth } = NextAuth(authConfig);
-
-export default auth;
+// Temporary pass-through middleware to fix MIDDLEWARE_INVOCATION_FAILED
+// TODO: Fix NextAuth edge runtime issue
+export default function middleware(request: NextRequest) {
+  return NextResponse.next();
+}
 
 export const config = {
   // Exclude API routes, static files, and public business pages from auth check
