@@ -1,4 +1,4 @@
-import "dotenv/config";
+// Removed dotenv/config for Edge runtime compatibility
 import { defineConfig, env } from "prisma/config";
 
 export default defineConfig({

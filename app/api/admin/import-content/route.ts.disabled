@@ -69,12 +69,12 @@ export async function POST(request: Request) {
       data: {
         name: businessData.name,
         slug: businessData.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-        phone: businessData.phone,
-        email: businessData.email,
-        website: businessData.website,
-        address: businessData.address,
-        city: businessData.city,
-        description: businessData.description,
+        phone: businessData.phone || '',
+        email: businessData.email || '',
+        website: businessData.website || undefined,
+        address: businessData.address || '',
+        city: businessData.city || '',
+        description: businessData.description || undefined,
         profileType: businessData.profileType as ProfileType,
         ownerId: user.id,
         approved: false, // Requires admin approval
